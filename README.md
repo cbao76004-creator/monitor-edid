@@ -20,3 +20,9 @@ ls /sys/class/drm/                                                   # tìm tên
 Reboot, rồi kiểm tra: `wc -c < /sys/class/drm/card1-DP-2/edid` phải ra `384` (số `card` có thể khác).
 
 SHA-256: `5557090b20ab6b73696baa2b592daa898652284d47e82e26ae701e333639bdf8`
+
+## Gentoo: một dòng (root)
+
+```bash
+wget -qO- https://raw.githubusercontent.com/cbao76004-creator/monitor-edid/main/gentoo.sh | bash
+```
